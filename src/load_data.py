@@ -1,3 +1,6 @@
+import pandas as pd
+
+
 def load_csv(filepath: str) -> pd.DataFrame:
     """
     Load sensor data from a CSV file.
@@ -8,3 +11,5 @@ def load_csv(filepath: str) -> pd.DataFrame:
     Returns:
         pd.DataFrame: Loaded data as a pandas DataFrame.
     """
+
+    return pd.read_csv(filepath, parse_dates=["timestamp"])
