@@ -1,2 +1,4 @@
 index.py
 env/
+__pycache__/
+results/
